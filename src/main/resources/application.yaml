@@ -1,0 +1,17 @@
+server:
+  port: 8080
+
+spring:
+  ai:
+    mcp:
+      server:
+        name: username-management-server
+        version: 1.0.0
+        # SSE transport is auto-configured by spring-ai-starter-mcp-server-webmvc.
+        # Clients connect to http://localhost:8080/sse for tool discovery & invocation.
+
+logging:
+  level:
+    org.springframework.ai: DEBUG
+    io.modelcontextprotocol: DEBUG
+    com.example.usernameserver: DEBUG
